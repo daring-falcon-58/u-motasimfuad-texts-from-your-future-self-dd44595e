@@ -129,3 +129,14 @@ the negative tests in the workdir prove each guard fires.
 ```sh
 python3 main.py            # writes entry.txt to $MAKEFUN_OUTPUT_DIR (default /output)
 ```
+
+## R2 swap
+
+If the R1 blind round (19:09 WIB) ranks entry #1 below the top-500 cut,
+swap to runner-up #2 for R2 (23:29 WIB):
+
+> Future you here. Stop apologizing to the self-checkout machine. In 2041 it apologized back. We're engaged now. The wedding's in June. You're invited.
+
+149 characters. #2 also scores 23/25 (5/5/4/4/5) and holds the best C2 in
+the set (5) — the sharpest single joke, the self-checkout engagement twist.
+Same entry pipeline (`main.py` + guards); only the line changes.
